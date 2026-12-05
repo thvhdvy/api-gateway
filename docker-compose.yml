@@ -1,5 +1,5 @@
 services:
-  config-server:
+  api-gateway:
     image: huuthanhmay14th/api-gateway:latest
     container_name: microservice-api-gateway
     ports:
