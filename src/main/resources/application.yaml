@@ -1,5 +1,9 @@
 spring:
   application:
     name: api-gateway
+---
+spring:
   config:
+    activate:
+      on-profile: "!test"
     import: configserver:http://config-server:8888
