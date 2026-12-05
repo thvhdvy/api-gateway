@@ -1,0 +1,13 @@
+services:
+  config-server:
+    image: huuthanhmay14th/api-gateway:latest
+    container_name: microservice-api-gateway
+    ports:
+      - "8080:8080"
+    networks:
+      - microservices-network
+    restart: unless-stopped
+
+networks:
+  microservices-network:
+    external: true
