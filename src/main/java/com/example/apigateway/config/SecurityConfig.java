@@ -14,7 +14,7 @@ import org.springframework.security.web.server.savedrequest.NoOpServerRequestCac
 @Configuration
 @EnableWebFluxSecurity
 public class SecurityConfig {
-    
+
     @Bean
     SecurityWebFilterChain securityWebFilterChain(ServerHttpSecurity http) {
         return http
