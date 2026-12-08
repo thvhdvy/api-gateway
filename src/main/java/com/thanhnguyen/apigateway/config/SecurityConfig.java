@@ -1,4 +1,4 @@
-package com.example.apigateway.config;
+package com.thanhnguyen.apigateway.config;
 
 
 import org.springframework.context.annotation.Bean;
