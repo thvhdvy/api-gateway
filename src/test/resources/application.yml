@@ -4,3 +4,6 @@ spring:
       enabled: false
       import-check:
         enabled: false
+app:
+  jwt:
+    secret: ${JWT_SECRET:test-only-secret-key-for-api-gateway-testing-123456789}
