@@ -23,6 +23,8 @@ jobs:
           cache: "gradle"
 
       - name: Run unit tests & build JAR artifact
+        env:
+          JWT_SECRET: test-only-secret-key-for-api-gateway-testing-123456789
         run: chmod +x gradlew && ./gradlew test bootJar --no-daemon
 
       - name: Upload JAR artifacts
