@@ -2,8 +2,8 @@ services:
   api-gateway:
     image: huuthanhmay14th/api-gateway:latest
     container_name: api-gateway
-    ports:
-      - "8080:8080"
+    expose:
+      - "8080"
     environment:
       SPRING_CONFIG_IMPORT: configserver:http://config-server:8888
       JWT_SECRET: ${JWT_SECRET}
@@ -15,7 +15,7 @@ services:
     #   auth-service:
     #     condition: service_healthy
     healthcheck:
-      test: [ "CMD-SHELL", "wget -qO- http://localhost:8080/actuator/health | grep -q UP || exit 1" ]
+      test: [ "CMD-SHELL", "wget -qO- http://localhost:9091/actuator/health | grep -q UP || exit 1" ]
       interval: 15s
       timeout: 5s
       retries: 5

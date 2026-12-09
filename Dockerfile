@@ -15,5 +15,5 @@ WORKDIR /app
 
 COPY --from=builder /workspace/build/libs/*.jar app.jar
 
-EXPOSE 8888
+EXPOSE 8080
 ENTRYPOINT ["java", "-jar", "/app/app.jar"]
