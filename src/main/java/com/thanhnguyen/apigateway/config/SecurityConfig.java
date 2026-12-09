@@ -19,7 +19,8 @@ public class SecurityConfig {
     SecurityWebFilterChain securityWebFilterChain(ServerHttpSecurity http) {
         return http
                 .authorizeExchange(ex -> ex
-                        .pathMatchers("/actuator/health/**").permitAll()
+                        .pathMatchers("/actuator/health/**",
+                                "/actuator/prometheus").permitAll()
                         .pathMatchers(HttpMethod.POST,
                                 "/api/auth/login",
                                 "/api/auth/register",
